@@ -8,6 +8,16 @@ venue: "Bodhi Village, Alathur, Palakkad"
 venue_ml: "ബോധി വില്ലേജ്, ആലത്തൂർ, പാലക്കാട്"
 og_image: "/images/og-featured.jpg"
 
+# ==============================================================================
+# TOP REGISTER CALLOUT (Appears right after the "Bodhi@21" heading)
+# ==============================================================================
+top_register:
+  enabled: true
+  button_text: "Register for Bodhi@21"
+  button_text_ml: "ബോധി@21-ൽ രജിസ്റ്റർ ചെയ്യുക"
+  button_url: "#contact"
+  open_in_new_tab: false
+
 hero_media:
   mode: "image"
   youtube_url: "https://www.youtube.com/shorts/ypZ2dCvbbXQ"
@@ -15,19 +25,17 @@ hero_media:
   delay_seconds: 5
   show_speed_control: false
   images:
-    - "/images/gallery/01.jpg"
-    - "/images/gallery/02.jpg"
-    - "/images/gallery/03.jpg"
-    - "/images/gallery/04.jpg"
-    - "/images/gallery/05.jpg"
-    - "/images/gallery/06.jpg"
+    - "/images/bodhi21/prev-01.jpg"
+    - "/images/bodhi21/prev-02.jpg"
+    - "/images/bodhi21/prev-03.jpg"
+    - "/images/bodhi21/prev-04.jpg"
 
 intro:
-  - "Marking twenty-one years since Bodhi Village Foundation began its journey in Alathur in 2005, Bodhi@21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
+  - "Marking twenty-one years since Bodhi Village began its journey in Alathur in 2005, Bodhi@21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
   - "Over two days, participants will experience morning Asanas, Pranayama, and Meditation alongside exhibitions of organic produce, conversations on sustainable living (Jaiva Jeevitham), Yogic philosophy (Yoga Darshanam), and evening Satsang."
 
 intro_ml:
-  - "2005-ൽ ആലത്തൂരിൽ ആരംഭിച്ച ബോധി വില്ലേജ് ഫൗണ്ടേഷന്റെ ഇരുപത്തിയൊന്നാം വാർഷികത്തോടനുബന്ധിച്ച് നടക്കുന്ന ബോധി@21 സംഗമത്തിലേക്ക് ഏവർക്കും സ്വാഗതം."
+  - "2005-ൽ ആലത്തൂരിൽ ആരംഭിച്ച ബോധി വില്ലേജിന്റെ ഇരുപത്തിയൊന്നാം വാർഷികത്തോടനുബന്ധിച്ച് നടക്കുന്ന ബോധി@21 സംഗമത്തിലേക്ക് ഏവർക്കും സ്വാഗതം."
   - "രണ്ട് ദിവസങ്ങളിലായി നടക്കുന്ന ഈ സംഗമത്തിൽ പ്രഭാത ആസനങ്ങൾ, പ്രാണായാമം, ധ്യാനം, ജൈവ ഉൽപ്പന്നങ്ങളുടെ പ്രദർശനം, 'ജൈവജീവിതം', 'യോഗദർശനം' എന്നിവയെക്കുറിച്ചുള്ള പ്രഭാഷണങ്ങൾ, സത്സംഗം എന്നിവ ഉണ്ടായിരിക്കുന്നതാണ്."
 
 highlights:
@@ -100,8 +108,8 @@ schedule:
         time_ml: "ഉച്ചയ്ക്ക് 2:00 – വൈകുന്നേരം 4:00"
         session: "Networking & Visiting Stalls"
         session_ml: "സൗഹൃദ സംഭാഷണവും സ്റ്റാൾ സന്ദർശനവും"
-        speaker: "Meet people of Bodhi Village community and explore organic produce,village products, and natural remedies."
-        speaker_ml: "ബോധി വില്ലേജ് സമൂഹത്തിലെ ആളുകളെ കാണുകയും ജൈവ ഉൽപ്പന്നങ്ങൾ, ഗ്രാമീണ ഉൽപ്പന്നങ്ങൾ, പ്രകൃതിചികിത്സാ മാർഗ്ഗങ്ങൾ എന്നിവയെക്കുറിച്ച് അറിയുകയും ചെയ്യുക."
+        speaker: ""
+        speaker_ml: ""
       - time: "4:00 PM – 6:00 PM"
         time_ml: "വൈകുന്നേരം 4:00 – 6:00"
         session: "Satsang"
@@ -157,32 +165,54 @@ schedule:
         speaker: ""
         speaker_ml: ""
 
-previous_gallery:
-  heading: "Memories from Previous Bodhi Gatherings"
-  heading_ml: "മുൻകാല ബോധി സംഗമങ്ങളുടെ ഓർമ്മകൾ"
-  subtitle: "Glimpses from past annual celebrations, organic exhibitions, and satsangs at Alathur."
-  subtitle_ml: "ആലത്തൂരിൽ നടന്ന മുൻ വാർഷിക ആഘോഷങ്ങളിൽ നിന്നുള്ള ദൃശ്യങ്ങൾ."
+# ==============================================================================
+# SESSIONS AT A GLANCE GALLERY — EACH ITEM SUPPORTS "src" OR "youtube_url"
+# ==============================================================================
+sessions_gallery:
+  heading: "Sessions at a Glance"
+  heading_ml: "പരിപാടികളുടെ ഒറ്റനോട്ടം"
+  subtitle: "A visual overview of the yoga, meditation, organic living, and satsang sessions at Bodhi Village."
+  subtitle_ml: "ബോധി വില്ലേജിലെ യോഗ, ധ്യാനം, ജൈവജീവിതം, സത്സംഗം എന്നിവയുടെ ദൃശ്യാവിഷ്കാരം."
   photos:
     - src: "/images/bodhi21/prev-01.jpg"
-      title: "Dawn Yoga & Pranayama Circle"
-      title_ml: "പ്രഭാത യോഗ & പ്രാണായാമം"
-      detail: "Participants gathering at sunrise for collective Hatha Yoga and breath awareness."
-      detail_ml: "സൂര്യോദയത്തോടൊപ്പം ഒത്തുചേർന്നുള്ള ഹഠയോഗയും പ്രാണായാമ പരിശീലനവും."
+      title: "Morning Asana, Pranayama & Meditation"
+      title_ml: "പ്രഭാത ആസനങ്ങൾ, പ്രാണായാമം & ധ്യാനം"
+      detail: "Starting the day at 6:00 AM with mindful postures and breathwork."
+      detail_ml: "രാവിലെ 6:00 മണിക്ക് ബോധപൂർവ്വമായ ആസനങ്ങളും ശ്വാസപ്രവർത്തനങ്ങളും കൊണ്ട് ദിനം ആരംഭിക്കുന്നു."
+    - src: "/images/bodhi21/prev-05.jpg"
+      title: "Morning Tranquil Wisdom Meditation"
+      title_ml: "പ്രഭാതത്തിലെ ശാന്തമായ ജ്ഞാന ധ്യാനം"
+      detail: "Participants gathering at first light to begin the retreat with warm loving-kindness, mental stillness, and clear awareness."
+      detail_ml: "പ്രഭാതത്തിലെ ആദ്യ പ്രകാശത്തോടൊപ്പം ഒത്തുചേർന്ന് സ്നേഹപൂർവ്വമായ മനസ്സും ശാന്തിയും വ്യക്തമായ ബോധവും കൊണ്ട് റിട്രീറ്റ് ആരംഭിക്കുന്നു."
     - src: "/images/bodhi21/prev-02.jpg"
-      title: "Jaiva Jeevitham & Farmer Meet"
-      title_ml: "ജൈവജീവിതം & കർഷക സംഗമം"
-      detail: "Interactive sessions with natural farmers sharing sustainable permaculture practices."
-      detail_ml: "പ്രകൃതി കർഷകർ തങ്ങളുടെ അനുഭവങ്ങൾ പങ്കുവെക്കുന്ന സംവാദ വേദി."
+      title: "Jaiva Jeevitham & Organic Wisdom"
+      title_ml: "ജൈവജീവിതവും പ്രകൃതി കൃഷിയും"
+      detail: "Exploring natural, sustainable living and earth-aligned farming practices."
+      detail_ml: "പ്രകൃതിയോടിണങ്ങിയ സുസ്ഥിര ജീവിതശൈലിയെയും ജൈവകൃഷിയെയും കുറിച്ചുള്ള സംവാദം."
     - src: "/images/bodhi21/prev-03.jpg"
-      title: "Organic & Naturopathy Exhibition Stalls"
-      title_ml: "ജൈവ & പ്രകൃതിചികിത്സാ പ്രദർശനം"
-      detail: "Local organic grains, traditional remedies, and wellness literature shared with visitors."
-      detail_ml: "ജൈവ ധാന്യങ്ങൾ, പാരമ്പര്യ ഔഷധങ്ങൾ, ആരോഗ്യ ഗ്രന്ഥങ്ങൾ എന്നിവയുടെ പ്രദർശനം."
+      title: "Organic & Wellness Stalls"
+      title_ml: "ജൈവ & ആരോഗ്യ പ്രദർശന സ്റ്റാളുകൾ"
+      detail: "Showcasing organic food products, naturopathy books, and holistic living resources."
+      detail_ml: "ജൈവ ഭക്ഷ്യോൽപ്പന്നങ്ങൾ, പ്രകൃതിചികിത്സാ ഗ്രന്ഥങ്ങൾ എന്നിവയുടെ പ്രദർശനം."
+    - src: "/images/bodhi21/prev-06.jpg"
+      title: "Yoga Darshanam"
+      title_ml: "യോഗദർശനം"
+      detail: "Participants exploring the foundational philosophy and timeless principles of classical Yoga through reflective study."
+      detail_ml: "പങ്കാളികൾ പ്രതിഫലനാത്മക പഠനത്തിലൂടെ ക്ലാസിക്കൽ യോഗത്തിന്റെ അടിസ്ഥാന തത്വങ്ങളും ശാശ്വത സിദ്ധാന്തങ്ങളും അന്വേഷിക്കുന്നു."
     - src: "/images/bodhi21/prev-04.jpg"
-      title: "Evening Satsang & Cultural Reflections"
-      title_ml: "സായാഹ്ന സത്സംഗം"
-      detail: "Orators, writers, and seekers coming together in contemplative dialogue."
-      detail_ml: "പ്രഭാഷകരും എഴുത്തുകാരും അന്വേഷകരും ഒത്തുചേരുന്ന സത്സംഗം."
+      title: "Satsang"
+      title_ml: "വൈകുന്നേരത്തെ സത്സംഗം"
+      detail: "Participants gathering at dusk for shared contemplation, quiet dialogue, and community connection."
+      detail_ml: "സന്ധ്യാകാലത്ത് ഒത്തുചേർന്ന് പങ്കാളികൾ പ്രതിഫലനവും ശാന്ത സംഭാഷണവും സമൂഹ ബന്ധവും അനുഭവിക്കുന്നു."
 
-registration_note: "All are warmly invited to join us at Bodhi Village, Alathur. Please reach out via our contact section to confirm your participation."
-registration_note_ml: "ആലത്തൂർ ബോധി വില്ലേജിലേക്ക് ഏവർക്കും ഹൃദ്യമായ സ്വാഗതം. പങ്കാളിത്തം ഉറപ്പാക്കാൻ ഞങ്ങളുമായി ബന്ധപ്പെടുക."
+# ==============================================================================
+# BOTTOM REGISTRATION NOTE & BUTTON (Enable/Disable + Custom Text & Link)
+# ==============================================================================
+bottom_register:
+  enabled: true
+  note: "All are warmly invited to join us at Bodhi Village, Alathur. Please reach out via our contact section to confirm your participation."
+  note_ml: "ആലത്തൂർ ബോധി വില്ലേജിലേക്ക് ഏവർക്കും ഹൃദ്യമായ സ്വാഗതം. പങ്കാളിത്തം ഉറപ്പാക്കാൻ ഞങ്ങളുമായി ബന്ധപ്പെടുക."
+  button_text: "Register Now"
+  button_text_ml: "ഇപ്പോൾ രജിസ്റ്റർ ചെയ്യുക"
+  button_url: "#contact"
+  open_in_new_tab: false

@@ -68,7 +68,7 @@
   </div>
 </section>
 
-<!-- SPECIAL FOUNDATION INITIATIVES -->
+<!-- SPECIAL INITIATIVES -->
 <section id="special-initiatives" class="section section-light">
   <div class="container">
     <div class="section-header">
@@ -105,7 +105,7 @@
   </div>
 </section>
 
-<!-- GALLERY -->
+<!-- GALLERY (SUPPORTS IMAGE OR YOUTUBE URL IN IDENTICAL FRAME) -->
 <section id="gallery" class="section section-light">
   <div class="container">
     <div class="section-header">
@@ -115,9 +115,10 @@
     </div>
     <div class="gallery-grid">
       {{ range $h.gallery.photos }}
+      {{- $cap := cond $isMl (.caption_ml | default .caption) .caption -}}
       <figure class="gallery-item">
-        <img src="{{ .src }}" alt="{{ .alt }}" loading="lazy">
-        <figcaption>{{ if $isMl }}{{ .caption_ml | default .caption }}{{ else }}{{ .caption }}{{ end }}</figcaption>
+        {{ partial "gallery-media.html" (dict "item" . "alt" (.alt | default $cap)) }}
+        <figcaption>{{ $cap }}</figcaption>
       </figure>
       {{ end }}
     </div>

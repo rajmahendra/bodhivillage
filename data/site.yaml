@@ -12,21 +12,13 @@ brand:
   name: "Bodhi Village"
   name_ml: "ബോധി വില്ലേജ്"
   logo: "/images/logo.jpg"
-  alt: "Bodhi Village Foundation Logo"
+  alt: "Bodhi Village Logo"
 
-# Default Watercolor Background Image (Configured in YAML)
-# Options in static/images/backgrounds/:
-#   - "/images/backgrounds/village-watercolor-1.jpg"
-#   - "/images/backgrounds/village-watercolor-2.jpg"
-#   - "/images/backgrounds/village-watercolor-3.jpg"
 background:
   enabled: true
   image: "/images/backgrounds/village-watercolor-1.jpg"
 
 nav:
-  - name: "Home"
-    name_ml: "ഹോം"
-    url: "/"
   - name: "About Us"
     name_ml: "ഞങ്ങളെക്കുറിച്ച്"
     url: "#about"
@@ -86,10 +78,9 @@ ui:
     about_gathering: "About the Gathering"
     two_day_flow: "Two-Day Flow"
     program_schedule: "Program Schedule"
-    past_archive: "Past Gatherings Archive"
-    contact_to_join: "Contact Us to Join"
+    past_archive: "Sessions at a Glance"
     rotation_delay: "Rotation Delay:"
-    footer_tagline: "Bodhi Village Foundation, Alathur, Palakkad. Rooted in Yoga, Permaculture & Organic Living."
+    footer_tagline: "Bodhi Village, Alathur, Palakkad."
   ml:
     weekly_rhythm: "പ്രതിവാര & പ്രതിമാസ പരിപാടികൾ"
     seasonal_camps: "ക്യാമ്പുകളും സാമൂഹിക പ്രവർത്തനങ്ങളും"
@@ -112,13 +103,12 @@ ui:
     about_gathering: "സംഗമത്തെക്കുറിച്ച്"
     two_day_flow: "ദ്വിദിന കാര്യപരിപാടി"
     program_schedule: "സമയക്രമം"
-    past_archive: "മുൻകാല സംഗമങ്ങളുടെ ഓർമ്മകൾ"
-    contact_to_join: "പങ്കെടുക്കാൻ ബന്ധപ്പെടുക"
+    past_archive: "പരിപാടികളുടെ ഒറ്റനോട്ടം"
     rotation_delay: "ചിത്രം മാറുന്ന സമയം:"
-    footer_tagline: "ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ, ആലത്തൂർ, പാലക്കാട്. യോഗ, പെർമാകൾച്ചർ, ജൈവ ജീവിതം."
+    footer_tagline: "ബോധി വില്ലേജ്, ആലത്തൂർ, പാലക്കാട്."
 
 seo:
-  site_name: "Bodhi Village Foundation"
+  site_name: "Bodhi Village"
   default_image: "/images/og-featured.jpg"
   twitter_card: "summary_large_image"
 
@@ -128,7 +118,7 @@ social:
   youtube: "https://www.youtube.com/@bodhialathur729"
 
 contact:
-  organization: "Bodhi Village Foundation"
+  organization: "Bodhi Village"
   address: "Alathur, Palakkad District, Kerala, India"
   address_ml: "ആലത്തൂർ, പാലക്കാട് ജില്ല, കേരളം, ഇന്ത്യ"
   email: "bodhialathur@gmail.com"

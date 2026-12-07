@@ -17,13 +17,13 @@ about:
   established: "Established in 2005"
   established_ml: "സ്ഥാപിതം 2005"
   paragraphs:
-    - "Nestled in the serene village of Alathur, Palakkad, Bodhi Village Foundation was established in 2005 with a vision to help individuals rediscover balance through nature-aligned living. What began as a humble initiative has evolved into a space where ancient wisdom meets mindful practice."
+    - "Nestled in the serene village of Alathur, Palakkad, Bodhi Village was established in 2005 with a vision to help individuals rediscover balance through nature-aligned living. What began as a humble initiative has evolved into a space where ancient wisdom meets mindful practice."
     - "Rooted in simplicity, daily life here begins with Hatha Yoga and Pranayama, guiding individuals toward inner stillness and awareness. Healing follows a holistic path, combining Siddha therapies, nature cure treatments, and mindful activities like Infinity Walking and Village Cycling."
     - "Founded by Krishna Kumar, an organic farmer and yoga practitioner with over 25 years of experience—and visiting faculty member at CESCI, Madurai, as well as four yoga associations across Europe—Bodhi Village reflects a life of purpose and simplicity. More than a retreat, it is a space to pause, realign, and reconnect with oneself."
   paragraphs_ml:
-    - "പ്രകൃതിയോടിണങ്ങിയ ജീവിതത്തിലൂടെ വ്യക്തികൾക്ക് ജീവിതസന്തുലനം വീണ്ടെടുക്കാൻ സഹായിക്കുക എന്ന ലക്ഷ്യത്തോടെ 2005-ൽ പാലക്കാട് ജില്ലയിലെ ആലത്തൂരിലാണ് ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ സ്ഥാപിതമായത്. പൗരാണിക ജ്ഞാനവും ബോധപൂർവ്വമായ ജീവിതശൈലിയും ഒത്തുചേരുന്ന ഒരിടമാണിത്."
+    - "പ്രകൃതിയോടിണങ്ങിയ ജീവിതത്തിലൂടെ വ്യക്തികൾക്ക് ജീവിതസന്തുലനം വീണ്ടെടുക്കാൻ സഹായിക്കുക എന്ന ലക്ഷ്യത്തോടെ 2005-ൽ പാലക്കാട് ജില്ലയിലെ ആലത്തൂരിലാണ് ബോധി വില്ലേജ് സ്ഥാപിതമായത്. പൗരാണിക ജ്ഞാനവും ബോധപൂർവ്വമായ ജീവിതശൈലിയും ഒത്തുചേരുന്ന ഒരിടമാണിത്."
     - "ഹഠയോഗയും പ്രാണായാമവും കൊണ്ടാണ് ഇവിടുത്തെ ദിനചര്യ ആരംഭിക്കുന്നത്. സിദ്ധ ചികിത്സ, പ്രകൃതിചികിത്സ, ഇൻഫിനിറ്റി വാക്കിംഗ്, വില്ലേജ് സൈക്ലിംഗ് എന്നിവയിലൂടെ സമഗ്രമായ ആരോഗ്യവും ആന്തരിക ശാന്തിയും ഇവിടെ പ്രോത്സാഹിപ്പിക്കപ്പെടുന്നു."
-    - "25 വർഷത്തിലേറെയായി ജൈവകൃഷിയിലും യോഗയിലും പ്രവർത്തിക്കുന്ന കൃഷ്ണകുമാറാണ് ബോധി വില്ലേജിന്റെ സ്ഥാപകൻ. മധുരയിലെ CESCI-യിലും യൂറോപ്പിലെ നാല് യോഗ അസോസിയേഷനുകളിലും വിസിറ്റിംഗ് ഫാക്കൽറ്റിയായ അദ്ദേഹത്തിന്റെ നേതൃത്വത്തിൽ സ്വയം പുനർനിർമ്മിക്കാനുള്ള ഒരു ഇടമായി ബോധി വില്ലേജ് നിലകൊള്ളുന്നു."
+    - "25 വർഷത്തിലേറെയായി ജൈവകൃഷിയിലും യോഗയിലും പ്രവർത്തിക്കുന്ന കൃഷ്ണകുമാറാണ് ബോധി വില്ലേജിന്റെ സ്ഥാപകൻ. മധുരയിലെ CESCI-യിലും യൂറോപ്പിലെ നാല് യോഗ അസോസിയേഷനുകളിലും വിസിറ്റിംഗ് ഫാക്കൽറ്റിയായ അദ്ദേഹത്തിന്റെ നേതൃത്വത്തിൽ സ്വയം പുനർനിർമ്മിക്കാനുള്ള ഒരു ഇടമായി ബോധി വില്ലജ് നിലകൊള്ളുന്നു."
   rectangle_image:
     enabled: true
     src: "/images/about-village.jpg"
@@ -92,8 +92,8 @@ regular_events:
       summary_ml: "സത്സംഗം, ഭജന, ഭഗവദ്ഗീത, യോഗദർശനം എന്നിവയുടെ പഠനവും പാരായണവും."
 
 special_initiatives:
-  heading: "Foundation Initiatives & Periodic Programs"
-  heading_ml: "ഫൗണ്ടേഷൻ സംരംഭങ്ങളും പ്രത്യേക പരിപാടികളും"
+  heading: "Bodhi Village Initiatives & Periodic Programs"
+  heading_ml: "ബോധി വില്ലേജ് സംരംഭങ്ങളും പ്രത്യേക പരിപാടികളും"
   subtitle: "Seasonal camps, deep-dive workshops, and rural empowerment activities conducted throughout the year."
   subtitle_ml: "വർഷം മുഴുവൻ നടക്കുന്ന വിവിധ ക്യാമ്പുകൾ, ശിൽപശാലകൾ, ഗ്രാമീണ ശാക്തീകരണ പ്രവർത്തനങ്ങൾ."
   items:
@@ -149,6 +149,10 @@ events_preview:
     cta_text_ml: "ബോധി@21 പൂർണ്ണ വിവരങ്ങൾ കാണുക"
     cta_url: "bodhi-21/"
 
+# ==============================================================================
+# HOME GALLERY — EACH ITEM SUPPORTS EITHER "image" (default) OR "youtube_url"
+# Both render inside a uniform 4:3 frame so images and videos look identical in size.
+# ==============================================================================
 gallery:
   heading: "Life at Bodhi Village"
   heading_ml: "ബോധി വില്ലേജിലെ ജീവിതം"
@@ -156,37 +160,47 @@ gallery:
   subtitle_ml: "ഞങ്ങളുടെ കൃഷിയിടങ്ങൾ, യോഗശാല, സാമൂഹിക സംഗമങ്ങൾ എന്നിവയിൽ നിന്നുള്ള ദൃശ്യങ്ങൾ."
   photos:
     - src: "/images/gallery/01.jpg"
+      youtube_url: ""
       alt: "Morning Hatha Yoga Session"
       caption: "Morning Hatha Yoga"
       caption_ml: "പ്രഭാത ഹഠയോഗ"
     - src: "/images/gallery/02.jpg"
+      youtube_url: ""
       alt: "Permaculture and Organic Farming"
       caption: "Organic Farm & Permaculture"
       caption_ml: "ജൈവകൃഷിയും പെർമാകൾച്ചറും"
     - src: "/images/gallery/03.jpg"
+      youtube_url: ""
       alt: "Millet and Vegan Meal"
       caption: "Wholesome Organic Meals"
       caption_ml: "സമീകൃത ജൈവ ഭക്ഷണം"
     - src: "/images/gallery/04.jpg"
+      youtube_url: ""
       alt: "Children's Vacation Camp"
       caption: "Annual Children's Camp"
       caption_ml: "വാർഷിക കുട്ടികളുടെ ക്യാമ്പ്"
     - src: "/images/gallery/05.jpg"
+      youtube_url: ""
       alt: "Village Cycling and Infinity Walking"
       caption: "Mindful Village Trails"
       caption_ml: "ഗ്രാമീണ പ്രകൃതി നടത്തം"
     - src: "/images/gallery/06.jpg"
+      youtube_url: ""
       alt: "Community Satsang"
       caption: "Community Gathering"
       caption_ml: "സാമൂഹിക സത്സംഗം"
+    - src: ""
+      youtube_url: "https://www.youtube.com/shorts/xWJHuziXtUk"
+      alt: "What is Yogam?"
+      caption: "What is Yogam?"
+      caption_ml: "യോഗം എന്താണ്?"
+    - src: ""
+      youtube_url: "https://www.youtube.com/shorts/cqKf22iZSPg"
+      alt: "Bodhi Village Alathur"
+      caption: "Bodhi Village Alathur"
+      caption_ml: "ബോധി വില്ലേജിലെ ആലത്തൂർ"
 
-# ==============================================================================
-# TEAM BEHIND BODHI VILLAGE — ADD AS MANY MEMBERS AS NEEDED BELOW
-# Each entry supports:
-#   visible: true/false (hide an individual member without deleting their entry)
-#   name / name_ml, role / role_ml, image, description / description_ml
-#   social: instagram, facebook, youtube, linkedin, website
-# ==============================================================================
+
 team:
   visible: true
   heading: "Team Behind Bodhi Village"
@@ -197,8 +211,8 @@ team:
     - visible: true
       name: "Krishna Kumar"
       name_ml: "കൃഷ്ണകുമാർ"
-      role: "Founder, Director & Yoga Practitioner"
-      role_ml: "സ്ഥാപകൻ, ഡയറക്ടർ & യോഗ പരിശീലകൻ"
+      role: "Founder, Organic Farmer & Yoga Practitioner"
+      role_ml: "സ്ഥാപകൻ, ജൈവകർഷകൻ & യോഗ പരിശീലകൻ"
       image: "/images/team/member-01.jpg"
       description: "With over 25 years of experience in organic farming and Hatha Yoga, Krishna Kumar guides Bodhi Village and serves as visiting faculty at CESCI Madurai and yoga associations across Europe."
       description_ml: "25 വർഷത്തിലേറെയായി ജൈവകൃഷിയിലും ഹഠയോഗയിലും പ്രവർത്തിക്കുന്ന കൃഷ്ണകുമാർ ബോധി വില്ലേജിന് നേതൃത്വം നൽകുന്നു."
@@ -210,13 +224,13 @@ team:
         website: ""
 
     - visible: true
-      name: "Beena"
-      name_ml: "ബീന"
-      role: "Director"
-      role_ml: "ഡയറക്ടർ"
+      name: "Team Member 2"
+      name_ml: "ടീം അംഗം 2"
+      role: "Yoga & Wellness Facilitator"
+      role_ml: "യോഗ & വെൽനസ് പരിശീലകൻ"
       image: "/images/team/member-02.jpg"
-      description: ""
-      description_ml: ""
+      description: "Supports daily morning and evening yoga sessions, pranayama practices, and seasonal wellness workshops at Bodhi Village, Alathur."
+      description_ml: "ദൈനംദിന യോഗ ക്ലാസുകൾക്കും പ്രാണായാമ പരിശീലനങ്ങൾക്കും നേതൃത്വം നൽകുന്നു."
       social:
         instagram: ""
         facebook: ""
@@ -224,7 +238,7 @@ team:
         linkedin: ""
         website: ""
 
-    - visible: false
+    - visible: true
       name: "Team Member 3"
       name_ml: "ടീം അംഗം 3"
       role: "Permaculture & Organic Farming Lead"
@@ -232,6 +246,21 @@ team:
       image: "/images/team/member-03.jpg"
       description: "Coordinates organic farming initiatives, soil and seed care, and the 2nd Saturday community market and lunch."
       description_ml: "ജൈവകൃഷി സംരംഭങ്ങളും രണ്ടാം ശനിയാഴ്ച ചന്തയും ഏകോപിപ്പിക്കുന്നു."
+      social:
+        instagram: ""
+        facebook: ""
+        youtube: ""
+        linkedin: ""
+        website: ""
+
+    - visible: true
+      name: "Team Member 4"
+      name_ml: "ടീം അംഗം 4"
+      role: "Community & Camp Coordinator"
+      role_ml: "കമ്മ്യൂണിറ്റി & ക്യാമ്പ് കോർഡിനേറ്റർ"
+      image: "/images/team/member-04.jpg"
+      description: "Helps organize Children's Camps, Youth Camps, Emotional Well-Being workshops, and Sunday Satsang gatherings."
+      description_ml: "കുട്ടികളുടെ ക്യാമ്പുകൾ, യുവജന ക്യാമ്പുകൾ, സത്സംഗങ്ങൾ എന്നിവ ഏകോപിപ്പിക്കുന്നു."
       social:
         instagram: ""
         facebook: ""

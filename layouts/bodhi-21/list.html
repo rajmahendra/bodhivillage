@@ -2,6 +2,8 @@
 {{ $e := hugo.Data.bodhi21 }}
 {{ $isMl := eq site.Language.Lang "ml" }}
 {{ $ui := cond $isMl hugo.Data.site.ui.ml hugo.Data.site.ui.en }}
+{{ $topReg := $e.top_register }}
+{{ $botReg := $e.bottom_register }}
 
 <section class="event-hero">
   <div class="container hero-grid">
@@ -10,13 +12,25 @@
       <div><span class="red-pill">{{ $ui.milestone_21 }}</span></div>
       <h1>{{ if $isMl }}{{ $e.title_ml | default $e.title }}{{ else }}{{ $e.title }}{{ end }}</h1>
       <p class="hero-subtitle">{{ if $isMl }}{{ $e.subtitle_ml | default $e.subtitle }}{{ else }}{{ $e.subtitle }}{{ end }}</p>
+
+      {{ if and $topReg $topReg.enabled }}
+      {{- $topBtnText := cond $isMl ($topReg.button_text_ml | default $topReg.button_text) $topReg.button_text -}}
+      <div class="top-register-cta">
+        <a href="{{ $topReg.button_url }}"
+           class="btn btn-red"
+           {{ if $topReg.open_in_new_tab }}target="_blank" rel="noopener noreferrer"{{ end }}>
+          {{ $topBtnText }}
+        </a>
+      </div>
+      {{ end }}
+
       <div class="event-banner-meta">
         <span><strong>{{ $ui.label_dates }}</strong> {{ if $isMl }}{{ $e.dates_ml | default $e.dates }}{{ else }}{{ $e.dates }}{{ end }}</span>
         <span><strong>{{ $ui.label_venue }}</strong> {{ if $isMl }}{{ $e.venue_ml | default $e.venue }}{{ else }}{{ $e.venue }}{{ end }}</span>
       </div>
     </div>
 
-    {{ partial "hero-media.html" (dict "media" $e.hero_media "altPrefix" "Bodhi@21 Previous Gathering") }}
+    {{ partial "hero-media.html" (dict "media" $e.hero_media "altPrefix" "Bodhi@21 Sessions") }}
   </div>
 </section>
 
@@ -77,30 +91,40 @@
   </div>
 </section>
 
-<section id="previous-event-gallery" class="section section-light">
+<!-- SESSIONS AT A GLANCE GALLERY (SUPPORTS IMAGE OR YOUTUBE URL IN IDENTICAL FRAME) -->
+<section id="sessions-at-a-glance" class="section section-light">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">{{ $ui.past_archive }}</span>
-      <h2>{{ if $isMl }}{{ $e.previous_gallery.heading_ml | default $e.previous_gallery.heading }}{{ else }}{{ $e.previous_gallery.heading }}{{ end }}</h2>
-      <p class="section-lead">{{ if $isMl }}{{ $e.previous_gallery.subtitle_ml | default $e.previous_gallery.subtitle }}{{ else }}{{ $e.previous_gallery.subtitle }}{{ end }}</p>
+      <h2>{{ if $isMl }}{{ $e.sessions_gallery.heading_ml | default $e.sessions_gallery.heading }}{{ else }}{{ $e.sessions_gallery.heading }}{{ end }}</h2>
+      <p class="section-lead">{{ if $isMl }}{{ $e.sessions_gallery.subtitle_ml | default $e.sessions_gallery.subtitle }}{{ else }}{{ $e.sessions_gallery.subtitle }}{{ end }}</p>
     </div>
 
     <div class="gallery-grid">
-      {{ range $e.previous_gallery.photos }}
+      {{ range $e.sessions_gallery.photos }}
+      {{- $itemTitle := cond $isMl (.title_ml | default .title) .title -}}
       <figure class="gallery-item detailed-gallery-card">
-        <img src="{{ .src }}" alt="{{ .title }}" loading="lazy">
+        {{ partial "gallery-media.html" (dict "item" . "alt" $itemTitle) }}
         <figcaption class="detailed-caption">
-          <h3>{{ if $isMl }}{{ .title_ml | default .title }}{{ else }}{{ .title }}{{ end }}</h3>
+          <h3>{{ $itemTitle }}</h3>
           <p>{{ if $isMl }}{{ .detail_ml | default .detail }}{{ else }}{{ .detail }}{{ end }}</p>
         </figcaption>
       </figure>
       {{ end }}
     </div>
 
+    {{ if and $botReg $botReg.enabled }}
+    {{- $botNote := cond $isMl ($botReg.note_ml | default $botReg.note) $botReg.note -}}
+    {{- $botBtnText := cond $isMl ($botReg.button_text_ml | default $botReg.button_text) $botReg.button_text -}}
     <div class="event-footer-cta">
-      <p>{{ if $isMl }}{{ $e.registration_note_ml | default $e.registration_note }}{{ else }}{{ $e.registration_note }}{{ end }}</p>
-      <a href="{{ "/" | relLangURL }}#contact" class="btn btn-red">{{ $ui.contact_to_join }}</a>
+      <p>{{ $botNote }}</p>
+      <a href="{{ $botReg.button_url }}"
+         class="btn btn-red"
+         {{ if $botReg.open_in_new_tab }}target="_blank" rel="noopener noreferrer"{{ end }}>
+        {{ $botBtnText }}
+      </a>
     </div>
+    {{ end }}
   </div>
 </section>
 {{ end }}

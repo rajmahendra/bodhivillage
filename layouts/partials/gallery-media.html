@@ -1,0 +1,33 @@
+{{- $item := .item -}}
+{{- $alt := .alt | default "Bodhi Village Gallery" -}}
+{{- $yt := $item.youtube_url | default "" -}}
+
+<div class="gallery-media-box">
+  {{- if ne $yt "" -}}
+    {{- $videoId := "" -}}
+    {{- if in $yt "/shorts/" -}}
+      {{- $parts := split $yt "/shorts/" -}}
+      {{- $after := index $parts 1 -}}
+      {{- $videoId = index (split (index (split $after "?") 0) "/") 0 -}}
+    {{- else if in $yt "youtu.be/" -}}
+      {{- $parts := split $yt "youtu.be/" -}}
+      {{- $after := index $parts 1 -}}
+      {{- $videoId = index (split (index (split $after "?") 0) "/") 0 -}}
+    {{- else if in $yt "v=" -}}
+      {{- $parts := split $yt "v=" -}}
+      {{- $after := index $parts 1 -}}
+      {{- $videoId = index (split $after "&") 0 -}}
+    {{- else -}}
+      {{- $videoId = $yt -}}
+    {{- end -}}
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ $videoId }}?rel=0&modestbranding=1"
+      title="{{ $alt }}"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  {{- else -}}
+    <img src="{{ $item.src }}" alt="{{ $alt }}" loading="lazy">
+  {{- end -}}
+</div>

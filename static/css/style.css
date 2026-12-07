@@ -563,11 +563,44 @@ body.lang-ml .event-spotlight h2 { font-size: 1.7rem; }
   display: flex;
   flex-direction: column;
 }
-.gallery-item img {
+.gallery-media-box {
+  position: relative;
   width: 100%;
-  height: 220px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0d120f;
+}
+.gallery-media-box img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   display: block;
+}
+.gallery-media-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.registration-callout {
+  background: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-left: 4px solid var(--alert-red);
+  border-radius: 8px;
+  padding: 1.15rem 1.35rem;
+  margin: 1.25rem 0 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.registration-callout p {
+  margin: 0;
+  color: var(--text-main);
+  font-size: 0.98rem;
+  flex: 1 1 260px;
 }
 .gallery-item figcaption {
   padding: 0.85rem 1rem;
@@ -593,8 +626,9 @@ body.lang-ml .detailed-gallery-card .detailed-caption h3 {
 }
 
 .team-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.75rem;
   align-items: stretch;
 }
@@ -605,11 +639,21 @@ body.lang-ml .detailed-gallery-card .detailed-caption h3 {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  width: 100%;
+  max-width: 340px;
+  flex: 1 1 290px;
+}
+.team-photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #18221c;
 }
 .team-photo-wrap img {
   width: 100%;
-  height: 260px;
+  height: 100%;
   object-fit: cover;
+  object-position: center top;
   display: block;
 }
 .team-body {
@@ -860,4 +904,30 @@ body.lang-ml .day-header h3 { font-size: 1.3rem; }
   .footer-right { align-items: flex-start; }
   .footer-links { justify-content: flex-start; }
   .scroll-top-btn { bottom: 1.25rem; right: 1.25rem; width: 42px; height: 42px; }
+}
+
+.top-register-cta {
+  margin-top: 1.25rem;
+}
+
+.gallery-media-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #0d120f;
+}
+.gallery-media-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gallery-media-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }

@@ -1,7 +1,7 @@
 baseURL = "https://bodhivillage.org/"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-title = "Bodhi Village Foundation | Yoga, Wellness & Organic Living"
+title = "Bodhi Village | Yoga, Wellness & Organic Living"
 disableKinds = ["taxonomy", "term"]
 
 [languages]
@@ -9,7 +9,7 @@ disableKinds = ["taxonomy", "term"]
     label = "English"
     locale = "en-us"
     weight = 1
-    title = "Bodhi Village Foundation | Yoga, Wellness & Organic Living"
+    title = "Bodhi Village | Yoga, Wellness & Organic Living"
     [languages.en.params]
       shortLabel = "EN"
       description = "A serene space in Alathur, Palakkad dedicated to Yoga, Meditation, Permaculture, and Holistic Village Empowerment since 2005."
@@ -19,14 +19,14 @@ disableKinds = ["taxonomy", "term"]
     locale = "ml-in"
     contentDir = "content/ml"
     weight = 2
-    title = "ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ | യോഗ, ആരോഗ്യം & ജൈവ ജീവിതം"
+    title = "ബോധി വില്ലേജ് | യോഗ, ആരോഗ്യം & ജൈവ ജീവിതം"
     [languages.ml.params]
       shortLabel = "മല"
       description = "2005 മുതൽ പാലക്കാട് ആലത്തൂരിൽ യോഗ, ധ്യാനം, പെർമാകൾച്ചർ, ജൈവകൃഷി, ഗ്രാമീണ ശാക്തീകരണം എന്നിവയ്ക്കായി പ്രവർത്തിക്കുന്ന സമാധാനപരമായ ഇടം."
 
 [params]
   keywords = "Bodhi Village, Alathur, Palakkad, Yoga, Meditation, Permaculture, Organic Farming, Naturopathy, Siddha, Kerala Wellness"
-  author = "Bodhi Village Foundation"
+  author = "Bodhi Village"
   logo = "/images/logo.jpg"
   favicon = "/favicon.ico"
   ogImage = "/images/og-featured.jpg"
