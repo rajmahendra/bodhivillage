@@ -211,8 +211,8 @@ team:
     - visible: true
       name: "Krishna Kumar"
       name_ml: "കൃഷ്ണകുമാർ"
-      role: "Founder, Organic Farmer & Yoga Practitioner"
-      role_ml: "സ്ഥാപകൻ, ജൈവകർഷകൻ & യോഗ പരിശീലകൻ"
+      role: "Founder, Director, Organic Farmer & Yoga Practitioner"
+      role_ml: "സ്ഥാപകൻ, ഡയറക്ടർ, ജൈവ കർഷകൻ, യോഗ പരിശീലകൻ"
       image: "/images/team/member-01.jpg"
       description: "With over 25 years of experience in organic farming and Hatha Yoga, Krishna Kumar guides Bodhi Village and serves as visiting faculty at CESCI Madurai and yoga associations across Europe."
       description_ml: "25 വർഷത്തിലേറെയായി ജൈവകൃഷിയിലും ഹഠയോഗയിലും പ്രവർത്തിക്കുന്ന കൃഷ്ണകുമാർ ബോധി വില്ലേജിന് നേതൃത്വം നൽകുന്നു."
@@ -224,13 +224,13 @@ team:
         website: ""
 
     - visible: true
-      name: "Team Member 2"
-      name_ml: "ടീം അംഗം 2"
-      role: "Yoga & Wellness Facilitator"
-      role_ml: "യോഗ & വെൽനസ് പരിശീലകൻ"
+      name: "Beena"
+      name_ml: "ബീന"
+      role: "Director"
+      role_ml: "ഡയറക്ടർ"
       image: "/images/team/member-02.jpg"
-      description: "Supports daily morning and evening yoga sessions, pranayama practices, and seasonal wellness workshops at Bodhi Village, Alathur."
-      description_ml: "ദൈനംദിന യോഗ ക്ലാസുകൾക്കും പ്രാണായാമ പരിശീലനങ്ങൾക്കും നേതൃത്വം നൽകുന്നു."
+      description: ""
+      description_ml: ""
       social:
         instagram: ""
         facebook: ""
@@ -238,7 +238,7 @@ team:
         linkedin: ""
         website: ""
 
-    - visible: true
+    - visible: false
       name: "Team Member 3"
       name_ml: "ടീം അംഗം 3"
       role: "Permaculture & Organic Farming Lead"
@@ -253,7 +253,7 @@ team:
         linkedin: ""
         website: ""
 
-    - visible: true
+    - visible: false
       name: "Team Member 4"
       name_ml: "ടീം അംഗം 4"
       role: "Community & Camp Coordinator"
