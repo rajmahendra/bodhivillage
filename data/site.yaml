@@ -24,6 +24,9 @@ background:
   image: "/images/backgrounds/village-watercolor-1.jpg"
 
 nav:
+  - name: "Home"
+    name_ml: "ഹോം"
+    url: "/"
   - name: "About Us"
     name_ml: "ഞങ്ങളെക്കുറിച്ച്"
     url: "#about"
@@ -49,8 +52,8 @@ nav:
     highlight: true
 
 hero:
-  title: "Bodhi Village Foundation"
-  title_ml: "ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ"
+  title: "Bodhi Village"
+  title_ml: "ബോധി വില്ലേജ്"
   subtitle: "Rediscovering Balance Through Yoga, Meditation, Permaculture & Nature-Aligned Living"
   subtitle_ml: "യോഗ, ധ്യാനം, പെർമാകൾച്ചർ, പ്രകൃതിയോടിണങ്ങിയ ജീവിതം എന്നിവയിലൂടെ ജീവിതസന്തുലനം വീണ്ടെടുക്കാം"
   location: "Alathur, Palakkad, Kerala • Established 2005"

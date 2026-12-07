@@ -13,12 +13,14 @@ hero_media:
   youtube_url: "https://www.youtube.com/shorts/ypZ2dCvbbXQ"
   youtube_title: "Bodhi@21 Gathering"
   delay_seconds: 5
-  show_speed_control: true
+  show_speed_control: false
   images:
-    - "/images/bodhi21/prev-01.jpg"
-    - "/images/bodhi21/prev-02.jpg"
-    - "/images/bodhi21/prev-03.jpg"
-    - "/images/bodhi21/prev-04.jpg"
+    - "/images/gallery/01.jpg"
+    - "/images/gallery/02.jpg"
+    - "/images/gallery/03.jpg"
+    - "/images/gallery/04.jpg"
+    - "/images/gallery/05.jpg"
+    - "/images/gallery/06.jpg"
 
 intro:
   - "Marking twenty-one years since Bodhi Village Foundation began its journey in Alathur in 2005, Bodhi@21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
