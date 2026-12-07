@@ -25,10 +25,12 @@ hero_media:
   delay_seconds: 5
   show_speed_control: false
   images:
-    - "/images/bodhi21/prev-01.jpg"
     - "/images/bodhi21/prev-02.jpg"
     - "/images/bodhi21/prev-03.jpg"
     - "/images/bodhi21/prev-04.jpg"
+    - "/images/bodhi21/prev-05.jpg"
+    - "/images/bodhi21/prev-06.jpg"
+    - "/images/bodhi21/prev-07.jpg"
 
 intro:
   - "Marking twenty-one years since Bodhi Village began its journey in Alathur in 2005, Bodhi@21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
