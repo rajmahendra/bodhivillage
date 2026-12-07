@@ -19,6 +19,9 @@ background:
   image: "/images/backgrounds/village-watercolor-1.jpg"
 
 nav:
+  - name: "Home"
+    name_ml: "ഹോം"
+    url: "/"
   - name: "About Us"
     name_ml: "ഞങ്ങളെക്കുറിച്ച്"
     url: "#about"
@@ -64,7 +67,7 @@ ui:
     people_facilitators: "People & Facilitators"
     visit_connect: "Visit & Connect"
     contact_us: "Contact Us"
-    contact_intro: "Come pause, realign, and reconnect with nature in the serene village of Alathur."
+    contact_intro: "Bodhi Village is a serene village community in Alathur, Palakkad, Kerala, where we live in harmony with nature and practice mindful living and whare with all."
     label_location: "Location:"
     label_email: "Email:"
     label_phone: "Phone:"
