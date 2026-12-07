@@ -1,0 +1,132 @@
+announcement:
+  enabled: true
+  badge: "UPCOMING 21ST YEAR CELEBRATION"
+  badge_ml: "21-ാം വാർഷിക ആഘോഷം"
+  text: "Bodhi@21 — Two-Day Annual Gathering in Alathur (Dec 25 & 26)"
+  text_ml: "ബോധി@21 — ആലത്തൂരിൽ ദ്വിദിന വാർഷിക സംഗമം (ഡിസംബർ 25 & 26)"
+  link_text: "Explore Event & Schedule →"
+  link_text_ml: "പരിപാടിയും സമയക്രമവും കാണുക →"
+  link_url: "/bodhi-21/"
+
+brand:
+  name: "Bodhi Village"
+  name_ml: "ബോധി വില്ലേജ്"
+  logo: "/images/logo.jpg"
+  alt: "Bodhi Village Foundation Logo"
+
+# Default Watercolor Background Image (Configured in YAML)
+# Options in static/images/backgrounds/:
+#   - "/images/backgrounds/village-watercolor-1.jpg"
+#   - "/images/backgrounds/village-watercolor-2.jpg"
+#   - "/images/backgrounds/village-watercolor-3.jpg"
+background:
+  enabled: true
+  image: "/images/backgrounds/village-watercolor-1.jpg"
+
+nav:
+  - name: "About Us"
+    name_ml: "ഞങ്ങളെക്കുറിച്ച്"
+    url: "#about"
+  - name: "Regular Events"
+    name_ml: "പതിവ് പരിപാടികൾ"
+    url: "#regular-events"
+  - name: "Initiatives"
+    name_ml: "സംരംഭങ്ങൾ"
+    url: "#special-initiatives"
+  - name: "Gallery"
+    name_ml: "ഗാലറി"
+    url: "#gallery"
+  - name: "Team"
+    name_ml: "ടീം"
+    url: "#team"
+    requires_team: true
+  - name: "Contact Us"
+    name_ml: "ബന്ധപ്പെടുക"
+    url: "#contact"
+  - name: "Bodhi@21"
+    name_ml: "ബോധി@21"
+    url: "bodhi-21/"
+    highlight: true
+
+hero:
+  title: "Bodhi Village Foundation"
+  title_ml: "ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ"
+  subtitle: "Rediscovering Balance Through Yoga, Meditation, Permaculture & Nature-Aligned Living"
+  subtitle_ml: "യോഗ, ധ്യാനം, പെർമാകൾച്ചർ, പ്രകൃതിയോടിണങ്ങിയ ജീവിതം എന്നിവയിലൂടെ ജീവിതസന്തുലനം വീണ്ടെടുക്കാം"
+  location: "Alathur, Palakkad, Kerala • Established 2005"
+  location_ml: "ആലത്തൂർ, പാലക്കാട്, കേരളം • സ്ഥാപിതം 2005"
+  cta_primary: "Explore Regular Events"
+  cta_primary_ml: "പതിവ് പരിപാടികൾ"
+  cta_secondary: "Bodhi@21 Gathering"
+  cta_secondary_ml: "ബോധി@21 സംഗമം"
+
+ui:
+  en:
+    weekly_rhythm: "Weekly & Monthly Rhythm"
+    seasonal_camps: "Seasonal Camps & Outreach"
+    annual_milestone: "Annual Milestone Event"
+    photo_archive: "Photo Archive"
+    people_facilitators: "People & Facilitators"
+    visit_connect: "Visit & Connect"
+    contact_us: "Contact Us"
+    contact_intro: "Come pause, realign, and reconnect with nature in the serene village of Alathur."
+    label_location: "Location:"
+    label_email: "Email:"
+    label_phone: "Phone:"
+    plan_visit: "Plan a Visit or Join a Session"
+    plan_visit_desc: "Reach out to inquire about our daily yoga batches, 2nd Saturday community market, or seasonal camps."
+    send_email: "Send an Email"
+    back_home: "← Back to Bodhi Village"
+    milestone_21: "21st Year Milestone"
+    label_dates: "Dates:"
+    label_venue: "Venue:"
+    about_gathering: "About the Gathering"
+    two_day_flow: "Two-Day Flow"
+    program_schedule: "Program Schedule"
+    past_archive: "Past Gatherings Archive"
+    contact_to_join: "Contact Us to Join"
+    rotation_delay: "Rotation Delay:"
+    footer_tagline: "Bodhi Village Foundation, Alathur, Palakkad. Rooted in Yoga, Permaculture & Organic Living."
+  ml:
+    weekly_rhythm: "പ്രതിവാര & പ്രതിമാസ പരിപാടികൾ"
+    seasonal_camps: "ക്യാമ്പുകളും സാമൂഹിക പ്രവർത്തനങ്ങളും"
+    annual_milestone: "വാർഷിക ആഘോഷം"
+    photo_archive: "ചിത്രശേഖരം"
+    people_facilitators: "പ്രവർത്തകരും മാർഗ്ഗദർശികളും"
+    visit_connect: "സന്ദർശിക്കുക & ബന്ധപ്പെടുക"
+    contact_us: "ബന്ധപ്പെടുക"
+    contact_intro: "പാലക്കാട് ആലത്തൂരിലെ ശാന്തമായ ഗ്രാമാന്തരീക്ഷത്തിൽ പ്രകൃതിയോടിണങ്ങി ജീവിക്കാൻ സ്വാഗതം."
+    label_location: "സ്ഥലം:"
+    label_email: "ഇമെയിൽ:"
+    label_phone: "ഫോൺ:"
+    plan_visit: "സന്ദർശനത്തിനോ പരിശീലനത്തിനോ ബന്ധപ്പെടുക"
+    plan_visit_desc: "ദൈനംദിന യോഗ ബാച്ചുകൾ, രണ്ടാം ശനിയാഴ്ച ചന്ത, ക്യാമ്പുകൾ എന്നിവയെക്കുറിച്ച് അറിയാൻ ബന്ധപ്പെടുക."
+    send_email: "ഇമെയിൽ അയയ്ക്കുക"
+    back_home: "← ബോധി വില്ലേജിലേക്ക് മടങ്ങുക"
+    milestone_21: "21-ാം വാർഷിക നാഴികക്കല്ല്"
+    label_dates: "തീയതി:"
+    label_venue: "വേദി:"
+    about_gathering: "സംഗമത്തെക്കുറിച്ച്"
+    two_day_flow: "ദ്വിദിന കാര്യപരിപാടി"
+    program_schedule: "സമയക്രമം"
+    past_archive: "മുൻകാല സംഗമങ്ങളുടെ ഓർമ്മകൾ"
+    contact_to_join: "പങ്കെടുക്കാൻ ബന്ധപ്പെടുക"
+    rotation_delay: "ചിത്രം മാറുന്ന സമയം:"
+    footer_tagline: "ബോധി വില്ലേജ് ഫൗണ്ടേഷൻ, ആലത്തൂർ, പാലക്കാട്. യോഗ, പെർമാകൾച്ചർ, ജൈവ ജീവിതം."
+
+seo:
+  site_name: "Bodhi Village Foundation"
+  default_image: "/images/og-featured.jpg"
+  twitter_card: "summary_large_image"
+
+social:
+  instagram: "https://www.instagram.com/bodhi.village/"
+  facebook: "https://www.facebook.com/bodhivillagefoundation"
+  youtube: "https://www.youtube.com/@bodhialathur729"
+
+contact:
+  organization: "Bodhi Village Foundation"
+  address: "Alathur, Palakkad District, Kerala, India"
+  address_ml: "ആലത്തൂർ, പാലക്കാട് ജില്ല, കേരളം, ഇന്ത്യ"
+  email: "bodhialathur@gmail.com"
+  phone: "+91 98765 43210"

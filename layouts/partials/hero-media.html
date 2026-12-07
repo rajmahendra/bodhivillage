@@ -1,0 +1,81 @@
+{{- $media := .media | default dict -}}
+{{- $altPrefix := .altPrefix | default "Bodhi Village" -}}
+{{- $mode := $media.mode | default "image" -}}
+{{- $isMl := eq site.Language.Lang "ml" -}}
+{{- $ui := cond $isMl hugo.Data.site.ui.ml hugo.Data.site.ui.en -}}
+
+{{- if eq $mode "video" -}}
+  {{- $rawUrl := $media.youtube_url | default "" -}}
+  {{- $videoId := "" -}}
+  {{- if in $rawUrl "/shorts/" -}}
+    {{- $parts := split $rawUrl "/shorts/" -}}
+    {{- $after := index $parts 1 -}}
+    {{- $videoId = index (split (index (split $after "?") 0) "/") 0 -}}
+  {{- else if in $rawUrl "youtu.be/" -}}
+    {{- $parts := split $rawUrl "youtu.be/" -}}
+    {{- $after := index $parts 1 -}}
+    {{- $videoId = index (split (index (split $after "?") 0) "/") 0 -}}
+  {{- else if in $rawUrl "v=" -}}
+    {{- $parts := split $rawUrl "v=" -}}
+    {{- $after := index $parts 1 -}}
+    {{- $videoId = index (split $after "&") 0 -}}
+  {{- else -}}
+    {{- $videoId = $rawUrl -}}
+  {{- end -}}
+
+  <div class="hero-media-wrapper">
+    <div class="hero-rect-frame hero-video-frame">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/{{ $videoId }}?rel=0&modestbranding=1"
+        title="{{ $media.youtube_title | default $altPrefix }}"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+{{- else -}}
+  {{- $imgs := $media.images | default slice -}}
+  {{- if and (eq (len $imgs) 0) $media.folder -}}
+    {{- $entries := readDir (printf "static/%s" $media.folder) -}}
+    {{- $imgs = slice -}}
+    {{- range $entries -}}
+      {{- if not .IsDir -}}
+        {{- $imgs = $imgs | append (printf "/%s/%s" $media.folder .Name) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $delaySec := $media.delay_seconds | default 5 -}}
+
+  <div class="hero-media-wrapper hero-carousel-wrapper" data-delay-seconds="{{ $delaySec }}">
+    <div class="hero-rect-frame">
+      {{ range $index, $imgSrc := $imgs }}
+      <div class="rect-slide {{ if eq $index 0 }}active{{ end }}" data-index="{{ $index }}">
+        <img src="{{ $imgSrc }}" alt="{{ $altPrefix }} {{ add $index 1 }}">
+      </div>
+      {{ end }}
+    </div>
+
+    {{ if gt (len $imgs) 1 }}
+    <div class="carousel-controls">
+      {{ range $index, $imgSrc := $imgs }}
+      <button class="carousel-dot {{ if eq $index 0 }}active{{ end }}" data-slide="{{ $index }}" aria-label="View image {{ add $index 1 }}"></button>
+      {{ end }}
+    </div>
+    {{ end }}
+
+    {{ if and $media.show_speed_control (gt (len $imgs) 1) }}
+    <div class="delay-control-bar">
+      <label>{{ $ui.rotation_delay }}</label>
+      <select class="delay-select hero-delay-select" aria-label="Select image rotation delay">
+        <option value="2" {{ if eq $delaySec 2 }}selected{{ end }}>2 sec</option>
+        <option value="3" {{ if eq $delaySec 3 }}selected{{ end }}>3 sec</option>
+        <option value="5" {{ if eq $delaySec 5 }}selected{{ end }}>5 sec</option>
+        <option value="8" {{ if eq $delaySec 8 }}selected{{ end }}>8 sec</option>
+        <option value="12" {{ if eq $delaySec 12 }}selected{{ end }}>12 sec</option>
+      </select>
+    </div>
+    {{ end }}
+  </div>
+{{- end -}}

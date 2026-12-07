@@ -1,0 +1,6 @@
+[build]
+  publish = "public"
+  command = "hugo --gc --minify --baseURL ${URL}"
+
+[build.environment]
+  HUGO_VERSION = "0.170.1" # Match your local 'hugo version'

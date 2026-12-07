@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {{- $pageTitle := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) -}}
+  {{- $pageDesc := .Params.description | default site.Params.description -}}
+  {{- $ogImg := (.Params.ogImage | default site.Params.ogImage) | absURL -}}
+  {{- $logoUrl := site.Params.logo | absURL -}}
+  {{- $bg := hugo.Data.site.background -}}
+
+  <title>{{ $pageTitle }}</title>
+  <meta name="description" content="{{ $pageDesc }}">
+  <meta name="keywords" content="{{ site.Params.keywords }}">
+  <meta name="author" content="{{ site.Params.author }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+  {{- end }}
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/jpeg" href="/images/logo.jpg">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.jpg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ hugo.Data.site.seo.site_name }}">
+  <meta property="og:title" content="{{ $pageTitle }}">
+  <meta property="og:description" content="{{ $pageDesc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $ogImg }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bodhi Village Foundation — Yoga, Wellness & Organic Living">
+
+  <meta name="twitter:card" content="{{ hugo.Data.site.seo.twitter_card }}">
+  <meta name="twitter:title" content="{{ $pageTitle }}">
+  <meta name="twitter:description" content="{{ $pageDesc }}">
+  <meta name="twitter:image" content="{{ $ogImg }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Bodhi Village Foundation",
+    "url": "{{ site.BaseURL }}",
+    "logo": "{{ $logoUrl }}",
+    "image": "{{ $ogImg }}",
+    "email": "{{ hugo.Data.site.contact.email }}",
+    "foundingDate": "2005",
+    "sameAs": [
+      "{{ hugo.Data.site.social.instagram }}",
+      "{{ hugo.Data.site.social.facebook }}",
+      "{{ hugo.Data.site.social.youtube }}"
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Krishna Kumar"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Alathur",
+      "addressRegion": "Palakkad, Kerala",
+      "addressCountry": "IN"
+    },
+    "description": "{{ $pageDesc }}"
+  }
+  </script>
+
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('bodhi-theme');
+      document.documentElement.setAttribute('data-theme', savedTheme || 'dark');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="lang-{{ site.Language.Lang }}">
+  {{ if and $bg.enabled $bg.image }}
+  <div class="village-bg-layer" style="background-image: url('{{ $bg.image }}');"></div>
+  {{ end }}
+
+  {{ partial "header.html" . }}
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+
+  <button id="scrollTopBtn" class="scroll-top-btn" type="button" aria-label="Scroll back to top" title="Back to Top">
+    ↑
+  </button>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

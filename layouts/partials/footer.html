@@ -1,0 +1,47 @@
+{{ $soc := hugo.Data.site.social }}
+{{ $isMl := eq site.Language.Lang "ml" }}
+{{ $ui := cond $isMl hugo.Data.site.ui.ml hugo.Data.site.ui.en }}
+{{ $homeBase := "/" | relLangURL }}
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="{{ hugo.Data.site.brand.logo }}" alt="{{ hugo.Data.site.brand.alt }}" width="34" height="34" class="footer-logo">
+      <p>© {{ now.Year }} {{ $ui.footer_tagline }}</p>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-links">
+        <a href="{{ $homeBase }}#about">{{ if $isMl }}ഞങ്ങളെക്കുറിച്ച്{{ else }}About{{ end }}</a>
+        <a href="{{ $homeBase }}#regular-events">{{ if $isMl }}പതിവ് പരിപാടികൾ{{ else }}Regular Events{{ end }}</a>
+        <a href="{{ $homeBase }}#special-initiatives">{{ if $isMl }}സംരംഭങ്ങൾ{{ else }}Initiatives{{ end }}</a>
+        <a href="{{ "bodhi-21/" | relLangURL }}">{{ if $isMl }}ബോധി@21{{ else }}Bodhi@21{{ end }}</a>
+        <a href="{{ $homeBase }}#gallery">{{ if $isMl }}ഗാലറി{{ else }}Gallery{{ end }}</a>
+        {{ if hugo.Data.home.team.visible }}
+          <a href="{{ $homeBase }}#team">{{ if $isMl }}ടീം{{ else }}Team{{ end }}</a>
+        {{ end }}
+        <a href="{{ $homeBase }}#contact">{{ if $isMl }}ബന്ധപ്പെടുക{{ else }}Contact{{ end }}</a>
+      </div>
+      <div class="footer-social" aria-label="Social Media Links">
+        {{ with $soc.instagram }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Bodhi Village on Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram</span>
+        </a>
+        {{ end }}
+        {{ with $soc.facebook }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Bodhi Village Foundation on Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          <span>Facebook</span>
+        </a>
+        {{ end }}
+        {{ with $soc.youtube }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Bodhi Village on YouTube">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          <span>YouTube</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</footer>

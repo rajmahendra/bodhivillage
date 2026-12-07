@@ -1,0 +1,217 @@
+{{ define "main" }}
+{{ $s := hugo.Data.site }}
+{{ $h := hugo.Data.home }}
+{{ $isMl := eq site.Language.Lang "ml" }}
+{{ $ui := cond $isMl $s.ui.ml $s.ui.en }}
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow">{{ if $isMl }}{{ $s.hero.location_ml | default $s.hero.location }}{{ else }}{{ $s.hero.location }}{{ end }}</p>
+      <h1>{{ if $isMl }}{{ $s.hero.title_ml | default $s.hero.title }}{{ else }}{{ $s.hero.title }}{{ end }}</h1>
+      <p class="hero-subtitle">{{ if $isMl }}{{ $s.hero.subtitle_ml | default $s.hero.subtitle }}{{ else }}{{ $s.hero.subtitle }}{{ end }}</p>
+      <div class="hero-actions">
+        <a href="#regular-events" class="btn btn-primary">{{ if $isMl }}{{ $s.hero.cta_primary_ml | default $s.hero.cta_primary }}{{ else }}{{ $s.hero.cta_primary }}{{ end }}</a>
+        <a href="{{ "bodhi-21/" | relLangURL }}" class="btn btn-outline">{{ if $isMl }}{{ $s.hero.cta_secondary_ml | default $s.hero.cta_secondary }}{{ else }}{{ $s.hero.cta_secondary }}{{ end }}</a>
+      </div>
+    </div>
+
+    {{ partial "hero-media.html" (dict "media" $h.hero_media "altPrefix" "Bodhi Village Hero Image") }}
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ if $isMl }}{{ $h.about.established_ml | default $h.about.established }}{{ else }}{{ $h.about.established }}{{ end }}</span>
+      <h2>{{ if $isMl }}{{ $h.about.heading_ml | default $h.about.heading }}{{ else }}{{ $h.about.heading }}{{ end }}</h2>
+    </div>
+    <div class="about-grid {{ if not $h.about.rectangle_image.enabled }}single-col{{ end }}">
+      <div class="about-text">
+        {{- $paras := cond $isMl ($h.about.paragraphs_ml | default $h.about.paragraphs) $h.about.paragraphs -}}
+        {{ range $paras }}
+          <p>{{ . }}</p>
+        {{ end }}
+      </div>
+      {{ if $h.about.rectangle_image.enabled }}
+      <figure class="about-rect-frame">
+        <img src="{{ $h.about.rectangle_image.src }}" alt="{{ $h.about.rectangle_image.alt }}" loading="lazy">
+      </figure>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- REGULAR EVENTS -->
+<section id="regular-events" class="section section-earth">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ $ui.weekly_rhythm }}</span>
+      <h2>{{ if $isMl }}{{ $h.regular_events.heading_ml | default $h.regular_events.heading }}{{ else }}{{ $h.regular_events.heading }}{{ end }}</h2>
+      <p class="section-lead">{{ if $isMl }}{{ $h.regular_events.subtitle_ml | default $h.regular_events.subtitle }}{{ else }}{{ $h.regular_events.subtitle }}{{ end }}</p>
+    </div>
+    <div class="cards-grid">
+      {{ range $h.regular_events.items }}
+      <article class="program-card regular-event-card">
+        <div class="event-card-top">
+          <span class="card-tag">{{ with .emoji }}{{ . }} {{ end }}{{ if $isMl }}{{ .badge_ml | default .badge }}{{ else }}{{ .badge }}{{ end }}</span>
+          <span class="fee-pill">{{ if $isMl }}{{ .fee_note_ml | default .fee_note }}{{ else }}{{ .fee_note }}{{ end }}</span>
+        </div>
+        <h3>{{ with .emoji }}<span class="event-title-emoji" aria-hidden="true">{{ . }}</span> {{ end }}{{ if $isMl }}{{ .title_ml | default .title }}{{ else }}{{ .title }}{{ end }}</h3>
+        <p class="schedule-time">🕒 {{ if $isMl }}{{ .schedule_ml | default .schedule }}{{ else }}{{ .schedule }}{{ end }}</p>
+        <p>{{ if $isMl }}{{ .summary_ml | default .summary }}{{ else }}{{ .summary }}{{ end }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL FOUNDATION INITIATIVES -->
+<section id="special-initiatives" class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ $ui.seasonal_camps }}</span>
+      <h2>{{ if $isMl }}{{ $h.special_initiatives.heading_ml | default $h.special_initiatives.heading }}{{ else }}{{ $h.special_initiatives.heading }}{{ end }}</h2>
+      <p class="section-lead">{{ if $isMl }}{{ $h.special_initiatives.subtitle_ml | default $h.special_initiatives.subtitle }}{{ else }}{{ $h.special_initiatives.subtitle }}{{ end }}</p>
+    </div>
+    <div class="cards-grid">
+      {{ range $h.special_initiatives.items }}
+      <article class="program-card initiative-card">
+        <span class="card-tag">{{ if $isMl }}{{ .tag_ml | default .tag }}{{ else }}{{ .tag }}{{ end }}</span>
+        <h3>{{ if $isMl }}{{ .title_ml | default .title }}{{ else }}{{ .title }}{{ end }}</h3>
+        <p>{{ if $isMl }}{{ .summary_ml | default .summary }}{{ else }}{{ .summary }}{{ end }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- BODHI@21 SPOTLIGHT -->
+<section id="bodhi-21-spotlight" class="section section-warm">
+  <div class="container">
+    <div class="event-spotlight">
+      <div>
+        <span class="red-pill">{{ $ui.annual_milestone }}</span>
+        <h2>{{ if $isMl }}{{ $h.events_preview.featured.title_ml | default $h.events_preview.featured.title }}{{ else }}{{ $h.events_preview.featured.title }}{{ end }}</h2>
+        <p class="event-meta"><strong>{{ $ui.label_dates }}</strong> {{ if $isMl }}{{ $h.events_preview.featured.dates_ml | default $h.events_preview.featured.dates }}{{ else }}{{ $h.events_preview.featured.dates }}{{ end }} &nbsp;|&nbsp; <strong>{{ $ui.label_venue }}</strong> {{ if $isMl }}{{ $h.events_preview.featured.venue_ml | default $h.events_preview.featured.venue }}{{ else }}{{ $h.events_preview.featured.venue }}{{ end }}</p>
+        <p>{{ if $isMl }}{{ $h.events_preview.featured.description_ml | default $h.events_preview.featured.description }}{{ else }}{{ $h.events_preview.featured.description }}{{ end }}</p>
+      </div>
+      <div class="event-cta-box">
+        <a href="{{ $h.events_preview.featured.cta_url | relLangURL }}" class="btn btn-red">{{ if $isMl }}{{ $h.events_preview.featured.cta_text_ml | default $h.events_preview.featured.cta_text }}{{ else }}{{ $h.events_preview.featured.cta_text }}{{ end }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ $ui.photo_archive }}</span>
+      <h2>{{ if $isMl }}{{ $h.gallery.heading_ml | default $h.gallery.heading }}{{ else }}{{ $h.gallery.heading }}{{ end }}</h2>
+      <p class="section-lead">{{ if $isMl }}{{ $h.gallery.subtitle_ml | default $h.gallery.subtitle }}{{ else }}{{ $h.gallery.subtitle }}{{ end }}</p>
+    </div>
+    <div class="gallery-grid">
+      {{ range $h.gallery.photos }}
+      <figure class="gallery-item">
+        <img src="{{ .src }}" alt="{{ .alt }}" loading="lazy">
+        <figcaption>{{ if $isMl }}{{ .caption_ml | default .caption }}{{ else }}{{ .caption }}{{ end }}</figcaption>
+      </figure>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- TEAM BEHIND BODHI VILLAGE -->
+{{ if $h.team.visible }}
+<section id="team" class="section section-earth">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ $ui.people_facilitators }}</span>
+      <h2>{{ if $isMl }}{{ $h.team.heading_ml | default $h.team.heading }}{{ else }}{{ $h.team.heading }}{{ end }}</h2>
+      <p class="section-lead">{{ if $isMl }}{{ $h.team.subtitle_ml | default $h.team.subtitle }}{{ else }}{{ $h.team.subtitle }}{{ end }}</p>
+    </div>
+    <div class="team-grid">
+      {{ range $h.team.members }}
+      {{- $memberVisible := true -}}
+      {{- if isset . "visible" }}{{- $memberVisible = .visible -}}{{- end -}}
+      {{ if $memberVisible }}
+      <article class="team-card">
+        <div class="team-photo-wrap">
+          <img src="{{ .image }}" alt="{{ .name }}" loading="lazy">
+        </div>
+        <div class="team-body">
+          <h3>{{ if $isMl }}{{ .name_ml | default .name }}{{ else }}{{ .name }}{{ end }}</h3>
+          <p class="team-role">{{ if $isMl }}{{ .role_ml | default .role }}{{ else }}{{ .role }}{{ end }}</p>
+          <p class="team-desc">{{ if $isMl }}{{ .description_ml | default .description }}{{ else }}{{ .description }}{{ end }}</p>
+          {{ if or .social.instagram .social.facebook .social.youtube .social.linkedin .social.website }}
+          <div class="team-social">
+            {{ with .social.instagram }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="team-social-link">Instagram</a>
+            {{ end }}
+            {{ with .social.facebook }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="team-social-link">Facebook</a>
+            {{ end }}
+            {{ with .social.youtube }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="team-social-link">YouTube</a>
+            {{ end }}
+            {{ with .social.linkedin }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="team-social-link">LinkedIn</a>
+            {{ end }}
+            {{ with .social.website }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="team-social-link">Website</a>
+            {{ end }}
+          </div>
+          {{ end }}
+        </div>
+      </article>
+      {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- CONTACT US -->
+<section id="contact" class="section section-dark">
+  <div class="container contact-grid">
+    <div>
+      <span class="section-tag light">{{ $ui.visit_connect }}</span>
+      <h2>{{ $ui.contact_us }}</h2>
+      <p>{{ $ui.contact_intro }}</p>
+      <ul class="contact-list">
+        <li><strong>{{ $ui.label_location }}</strong> {{ if $isMl }}{{ $s.contact.address_ml | default $s.contact.address }}{{ else }}{{ $s.contact.address }}{{ end }}</li>
+        <li><strong>{{ $ui.label_email }}</strong> <a href="mailto:{{ $s.contact.email }}">{{ $s.contact.email }}</a></li>
+        <li><strong>{{ $ui.label_phone }}</strong> <a href="tel:{{ $s.contact.phone }}">{{ $s.contact.phone }}</a></li>
+      </ul>
+      <div class="contact-social-links" aria-label="Connect on Social Media">
+        {{ with $s.social.instagram }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram</span>
+        </a>
+        {{ end }}
+        {{ with $s.social.facebook }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          <span>Facebook</span>
+        </a>
+        {{ end }}
+        {{ with $s.social.youtube }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          <span>YouTube</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+    <div class="contact-box">
+      <h3>{{ $ui.plan_visit }}</h3>
+      <p>{{ $ui.plan_visit_desc }}</p>
+      <a href="mailto:{{ $s.contact.email }}?subject=Inquiry%20-%20Bodhi%20Village" class="btn btn-primary">{{ $ui.send_email }}</a>
+    </div>
+  </div>
+</section>
+{{ end }}

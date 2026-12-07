@@ -1,0 +1,73 @@
+{{ $s := hugo.Data.site }}
+{{ $h := hugo.Data.home }}
+{{ $isMl := eq site.Language.Lang "ml" }}
+
+{{ if $s.announcement.enabled }}
+<div class="top-red-highlighter" role="region" aria-label="Upcoming Event Announcement">
+  <div class="container highlighter-inner">
+    <span class="highlighter-badge">{{ if $isMl }}{{ $s.announcement.badge_ml | default $s.announcement.badge }}{{ else }}{{ $s.announcement.badge }}{{ end }}</span>
+    <span class="highlighter-text">{{ if $isMl }}{{ $s.announcement.text_ml | default $s.announcement.text }}{{ else }}{{ $s.announcement.text }}{{ end }}</span>
+    <a href="{{ $s.announcement.link_url | relLangURL }}" class="highlighter-link">{{ if $isMl }}{{ $s.announcement.link_text_ml | default $s.announcement.link_text }}{{ else }}{{ $s.announcement.link_text }}{{ end }}</a>
+  </div>
+</div>
+{{ end }}
+
+<header class="site-header">
+  <div class="container nav-inner">
+    <a href="{{ "/" | relLangURL }}" class="brand">
+      <img src="{{ $s.brand.logo }}" alt="{{ $s.brand.alt }}" class="brand-logo" width="44" height="44">
+      <span class="brand-name">{{ if $isMl }}{{ $s.brand.name_ml | default $s.brand.name }}{{ else }}{{ $s.brand.name }}{{ end }}</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="nav-links-list">
+        {{ range $s.nav }}
+          {{ if or (not .requires_team) $h.team.visible }}
+            {{- $label := cond $isMl (.name_ml | default .name) .name -}}
+            {{- $targetUrl := .url -}}
+            {{- if hasPrefix .url "#" -}}
+              {{- $targetUrl = printf "%s%s" ("/" | relLangURL) .url -}}
+            {{- else -}}
+              {{- $targetUrl = .url | relLangURL -}}
+            {{- end -}}
+            {{ if .highlight }}
+              <a href="{{ $targetUrl }}" class="nav-event-pill">{{ $label }}</a>
+            {{ else }}
+              <a href="{{ $targetUrl }}">{{ $label }}</a>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      </div>
+
+      <div class="nav-utility-controls">
+        <div class="lang-switch-group" role="group" aria-label="Language Switcher">
+          {{- $currentLang := site.Language.Lang -}}
+          {{- range hugo.Sites -}}
+            {{- $langCode := .Language.Lang -}}
+            {{- $short := .Language.Params.shortLabel | default (upper $langCode) -}}
+            {{- $targetHref := "" -}}
+            {{- range $.AllTranslations -}}
+              {{- if eq .Language.Lang $langCode -}}
+                {{- $targetHref = .RelPermalink -}}
+              {{- end -}}
+            {{- end -}}
+            {{- if not $targetHref -}}
+              {{- $targetHref = cond (eq $langCode "en") "/" (printf "/%s/" $langCode) -}}
+            {{- end -}}
+            <a href="{{ $targetHref }}"
+               class="lang-pill-btn {{ if eq $currentLang $langCode }}active{{ end }}"
+               hreflang="{{ $langCode }}"
+               title="{{ .Language.Label }}">
+              {{ $short }}
+            </a>
+          {{- end -}}
+        </div>
+
+        <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Toggle Dark or Light Mode" title="Switch Dark / Light Theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+          <span class="theme-label" id="themeLabel">Light</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
