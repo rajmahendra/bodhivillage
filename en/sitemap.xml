@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bodhivillage.org/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://bodhivillage.org/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ml-in"
+                href="https://bodhivillage.org/ml/"
+                />
+  </url><url>
+    <loc>https://bodhivillage.org/bodhi-21/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://bodhivillage.org/bodhi-21/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ml-in"
+                href="https://bodhivillage.org/ml/bodhi-21/"
+                />
+  </url><url>
+    <loc>https://bodhivillage.org/ml/</loc>
+  </url><url>
+    <loc>https://bodhivillage.org/ml/bodhi-21/</loc>
+  </url>
+</urlset>
