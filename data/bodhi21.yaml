@@ -1,9 +1,9 @@
-title: "Bodhi@21"
-title_ml: "ബോധി@21"
+title: "Bodhi @ 21"
+title_ml: "ബോധി @ 21"
 subtitle: "Celebrating 21 Years of Mindful Living, Yoga & Village Empowerment"
 subtitle_ml: "21 വർഷത്തെ ജൈവ ജീവിതം, യോഗ, ഗ്രാമീണ ശാക്തീകരണം എന്നിവയുടെ ആഘോഷം"
-dates: "December 25 & 26"
-dates_ml: "ഡിസംബർ 25 & 26"
+dates: "Dec, 25 & 26; Fri., Sat."
+dates_ml: "ഡിസംബർ 25 & 26; വെള്ളി, ശനി"
 venue: "Bodhi Village, Alathur, Palakkad"
 venue_ml: "ബോധി വില്ലേജ്, ആലത്തൂർ, പാലക്കാട്"
 og_image: "/images/og-featured.jpg"
@@ -13,15 +13,15 @@ og_image: "/images/og-featured.jpg"
 # ==============================================================================
 top_register:
   enabled: true
-  button_text: "Register for Bodhi@21"
-  button_text_ml: "ബോധി@21-ൽ രജിസ്റ്റർ ചെയ്യുക"
+  button_text: "Register for Bodhi @21"
+  button_text_ml: "ബോധി @ 21-ൽ രജിസ്റ്റർ ചെയ്യുക"
   button_url: "#contact"
   open_in_new_tab: false
 
 hero_media:
   mode: "image"
   youtube_url: "https://www.youtube.com/shorts/ypZ2dCvbbXQ"
-  youtube_title: "Bodhi@21 Gathering"
+  youtube_title: "Bodhi @21 Gathering"
   delay_seconds: 5
   show_speed_control: false
   images:
@@ -33,11 +33,11 @@ hero_media:
     - "/images/bodhi21/prev-07.jpg"
 
 intro:
-  - "Marking twenty-one years since Bodhi Village began its journey in Alathur in 2005, Bodhi@21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
+  - "Marking twenty-one years since Bodhi Village began its journey in Alathur in 2005, Bodhi @ 21 brings together practitioners, organic farmers, thinkers, and seekers for two days of shared stillness, dialogue, and celebration."
   - "Over two days, participants will experience morning Asanas, Pranayama, and Meditation alongside exhibitions of organic produce, conversations on sustainable living (Jaiva Jeevitham), Yogic philosophy (Yoga Darshanam), and evening Satsang."
 
 intro_ml:
-  - "2005-ൽ ആലത്തൂരിൽ ആരംഭിച്ച ബോധി വില്ലേജിന്റെ ഇരുപത്തിയൊന്നാം വാർഷികത്തോടനുബന്ധിച്ച് നടക്കുന്ന ബോധി@21 സംഗമത്തിലേക്ക് ഏവർക്കും സ്വാഗതം."
+  - "2005-ൽ ആലത്തൂരിൽ ആരംഭിച്ച ബോധി വില്ലേജിന്റെ ഇരുപത്തിയൊന്നാം വാർഷികത്തോടനുബന്ധിച്ച് നടക്കുന്ന ബോധി @ 21 സംഗമത്തിലേക്ക് ഏവർക്കും സ്വാഗതം."
   - "രണ്ട് ദിവസങ്ങളിലായി നടക്കുന്ന ഈ സംഗമത്തിൽ പ്രഭാത ആസനങ്ങൾ, പ്രാണായാമം, ധ്യാനം, ജൈവ ഉൽപ്പന്നങ്ങളുടെ പ്രദർശനം, 'ജൈവജീവിതം', 'യോഗദർശനം' എന്നിവയെക്കുറിച്ചുള്ള പ്രഭാഷണങ്ങൾ, സത്സംഗം എന്നിവ ഉണ്ടായിരിക്കുന്നതാണ്."
 
 highlights:
@@ -61,8 +61,8 @@ highlights:
 schedule:
   - day_label: "Day 1"
     day_label_ml: "ഒന്നാം ദിവസം"
-    date: "December 25"
-    date_ml: "ഡിസംബർ 25"
+    date: "December 25, Friday"
+    date_ml: "ഡിസംബർ 25, വെള്ളിയാഴ്ച"
     slots:
       - time: "6:00 AM – 7:00 AM"
         time_ml: "രാവിലെ 6:00 – 7:00"
@@ -116,13 +116,13 @@ schedule:
         time_ml: "വൈകുന്നേരം 4:00 – 6:00"
         session: "Satsang"
         session_ml: "സത്സംഗം"
-        speaker: "Showkath (Writer and Orator)"
-        speaker_ml: "ഷൗക്കത്ത് (എഴുത്തുകാരൻ & പ്രഭാഷകൻ)"
+        speaker: "Showkath, Writer and Orator"
+        speaker_ml: "ഷോകത്ത്, എഴുത്തുകാരനും പ്രഭാഷകനും"
 
   - day_label: "Day 2"
     day_label_ml: "രണ്ടാം ദിവസം"
-    date: "December 26"
-    date_ml: "ഡിസംബർ 26"
+    date: "December 26, Saturday"
+    date_ml: "ഡിസംബർ 26, ശനിയാഴ്ച"
     slots:
       - time: "6:00 AM – 7:00 AM"
         time_ml: "രാവിലെ 6:00 – 7:00"

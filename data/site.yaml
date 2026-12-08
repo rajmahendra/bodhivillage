@@ -2,8 +2,8 @@ announcement:
   enabled: true
   badge: "UPCOMING 21ST YEAR CELEBRATION"
   badge_ml: "21-ാം വാർഷിക ആഘോഷം"
-  text: "Bodhi@21 — Two-Day Annual Gathering in Alathur (Dec 25 & 26)"
-  text_ml: "ബോധി@21 — ആലത്തൂരിൽ ദ്വിദിന വാർഷിക സംഗമം (ഡിസംബർ 25 & 26)"
+  text: "Bodhi @ 21 — Two-Day Annual Gathering in Alathur (Dec 25 & 26)"
+  text_ml: "ബോധി @ 21 — ആലത്തൂരിൽ ദ്വിദിന വാർഷിക സംഗമം (ഡിസംബർ 25 & 26)"
   link_text: "Explore Event & Schedule →"
   link_text_ml: "പരിപാടിയും സമയക്രമവും കാണുക →"
   link_url: "/bodhi-21/"
@@ -41,8 +41,8 @@ nav:
   - name: "Contact Us"
     name_ml: "ബന്ധപ്പെടുക"
     url: "#contact"
-  - name: "Bodhi@21"
-    name_ml: "ബോധി@21"
+  - name: "Bodhi @ 21"
+    name_ml: "ബോധി @ 21"
     url: "bodhi-21/"
     highlight: true
 
@@ -55,8 +55,8 @@ hero:
   location_ml: "ആലത്തൂർ, പാലക്കാട്, കേരളം • സ്ഥാപിതം 2005"
   cta_primary: "Explore Regular Events"
   cta_primary_ml: "പതിവ് പരിപാടികൾ"
-  cta_secondary: "Bodhi@21 Gathering"
-  cta_secondary_ml: "ബോധി@21 സംഗമം"
+  cta_secondary: "Bodhi @ 21 Gathering"
+  cta_secondary_ml: "ബോധി @ 21 സംഗമം"
 
 ui:
   en:
@@ -119,6 +119,7 @@ social:
   instagram: "https://www.instagram.com/bodhi.village/"
   facebook: "https://www.facebook.com/bodhivillagefoundation"
   youtube: "https://www.youtube.com/@bodhialathur729"
+  whatsapp: "https://whatsapp.com/channel/0029Vb9UiFN2f3EJ2CpzkJ2R"
 
 contact:
   organization: "Bodhi Village"
